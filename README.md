@@ -9,6 +9,7 @@ This repository holds the account-wide default community health files for [`then
 | [`SECURITY.md`](SECURITY.md) | Vulnerability reporting and coordinated disclosure policy |
 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Community behaviour standards and enforcement |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | General contribution guidelines for issues and pull requests |
+| [`SUPPORT.md`](SUPPORT.md) | Support channels and where to report bugs vs security issues |
 | [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/) | Default bug report and feature request forms |
 | [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) | Default pull request checklist |
 

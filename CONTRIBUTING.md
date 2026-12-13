@@ -6,7 +6,7 @@ Thank you for your interest in contributing. Where a repository includes its own
 
 - Check existing issues before opening a new one.
 - For bugs, include the version or commit SHA, environment details, and minimal reproduction steps.
-- For security vulnerabilities, **do not open a public issue**—follow the private reporting process in [`SECURITY.md`](SECURITY.md).
+- For security vulnerabilities, **do not open a public issue**—follow the private reporting process in [`SECURITY.md`](https://github.com/thenayanhazra/.github/blob/main/SECURITY.md).
 
 ## Opening a pull request
 
@@ -17,4 +17,4 @@ Thank you for your interest in contributing. Where a repository includes its own
 
 ## Review expectations
 
-All contributions are reviewed against the repository's CI checks and [Code of Conduct](CODE_OF_CONDUCT.md). Clear commit messages and concise PR descriptions help reviews move quickly.
+All contributions are reviewed against the repository's CI checks and [Code of Conduct](https://github.com/thenayanhazra/.github/blob/main/CODE_OF_CONDUCT.md). Clear commit messages and concise PR descriptions help reviews move quickly.
