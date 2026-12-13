@@ -30,8 +30,8 @@ body:
     id: environment
     attributes:
       label: Environment
-      description: OS, runtime version (Python / Rust), and commit SHA or release tag.
-      placeholder: "e.g. Ubuntu 24.04, Python 3.12, main @ abc1234"
+      description: OS, runtime or browser version (Python / Rust / Browser), and commit SHA or release tag.
+      placeholder: "e.g. Ubuntu 24.04, Python 3.12 / Chrome 131, main @ abc1234"
     validations:
       required: false
   - type: textarea

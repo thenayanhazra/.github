@@ -11,7 +11,7 @@ We pledge to treat every contributor and reader with respect, regardless of expe
 - **Be constructive and specific.** Focus on the code, facts, evidence and how to improve the work.
 - **Remember what it felt like to be new.** Questions in Issues or Discussions deserve patient, clear answers without gatekeeping or condescension.
 - **Keep recommendations honest.** Disclose affiliation when suggesting your own tool, course or service, and avoid unsolicited promotion.
-- **Practise responsible security.** Keep testing authorised, report vulnerabilities privately via [`SECURITY.md`](SECURITY.md), and never share live credentials or private data.
+- **Practise responsible security.** Keep testing authorised, report vulnerabilities privately via [`SECURITY.md`](https://github.com/thenayanhazra/.github/blob/main/SECURITY.md), and never share live credentials or private data.
 
 ## Unacceptable behaviour
 
